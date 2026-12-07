@@ -1,5 +1,8 @@
 # Ex. No. 1.1 – Design and Draft the Given 2D Sketches in Modelling Software
-
+## Name
+Nithin S
+## Date
+05.10.26
 ## Aim
 To sketch the given drawing with dimensions using Autodesk Fusion 360.
 
